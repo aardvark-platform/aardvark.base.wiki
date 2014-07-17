@@ -14,3 +14,6 @@ A short list of included features:
 * minimum spanning tree / shortest path / etc.
 * polynomial solver / LU-Factorization / QR-Factorization
 * and many more
+
+## NuGet
+Aardvark.Base is also distributed as a binary package via NuGet. See https://www.nuget.org/packages/Aardvark.Base.
