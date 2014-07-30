@@ -47,8 +47,8 @@ a % b        // component-wise modulo
 ```
 a == b               // component-wise comparison
 a != b
-a.allSmaller(b)      // component-wise smaller-than (true if all comparisons are true)
-a.anySmaller(b)      // component-wise smaller-than (true if at least one comparison is true)
+a.AllSmaller(b)      // component-wise smaller-than (true if all comparisons are true)
+a.AnySmaller(b)      // component-wise smaller-than (true if at least one comparison is true)
 ...                  // Smaller, SmallerEqual, Greater, GreaterEqual
 ```
 ###Swizzles
