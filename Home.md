@@ -15,3 +15,8 @@ This library contains data types and algorithms commonly used in computer graphi
 * minimum spanning tree / shortest path / etc.
 * polynomial solver / LU-Factorization / QR-Factorization
 * ...
+
+## Aardvark Platform
+Our **quickstart** for [Windows](https://github.com/aardvark-platform/aardvark.docs/wiki/Quickstart-Windows) and [Linux](https://github.com/aardvark-platform/aardvark.docs/wiki/Quickstart-Linux) smoothes the path for your Aardvark experience! 
+
+Do not forget to checkout our [wiki](https://github.com/aardvarkplatform/aardvark.docs/wiki) and various [examples](https://github.com/aardvark-platform/aardvark.docs), where your contriubtion is very welcomed!
