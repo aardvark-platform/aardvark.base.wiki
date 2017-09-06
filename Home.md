@@ -1,8 +1,3 @@
-# Aardvark
-Aardvark is a collection of libraries for real-time rendering and visualization developed at the [VRVis Research Center](http://www.vrvis.at) since 2006.
-Since parts of our framework might be helpful for other visualization projects we decided to make them open source. Of course we would also be very happy to see other people contributing to the project.
-This repository is our base library (Aardvark.Base).
-
 Aardvark.Base is also distributed as a binary package via NuGet. See https://www.nuget.org/packages/Aardvark.Base.
 
 ## Aardvark.Base
