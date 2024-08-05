@@ -1,6 +1,6 @@
 Aardvark.Base 5.3 moves from .NET 6 (support ends on November 12, 2024) to .NET 8 and F# 8. We use this transition as an opportunity to release a new major version with some breaking changes that have been pending for some time. This document details the changes to help developers port their applications to the new version.
 
-## `SixLabors.ImageSharp` dependency
+## SixLabors.ImageSharp dependency
 The built-in dependency on `SixLabors.ImageSharp` has been removed from `Aardvark.Base.Tensors` in favor of a separate package. If you want to continue using the ImageSharp loader simply reference the `Aardvark.PixImage.ImageSharp` package. You may also use another loader from the [Aardvark.Data](https://github.com/aardvark-platform/aardvark.data) repository.
 
 Currently, `Aardvark.PixImage.ImageSharp` only supports `SixLabors.ImageSharp` 2.x, which is no longer being actively developed. We plan to migrate to version 3.x (.NET Standard 2.1 only) in the future. Having a separate package allows us to do this without being forced to drop support for .NET Standard 2.0 for the whole Aardvark platform (at least it should be less of a hassle to support both).
@@ -38,7 +38,7 @@ Some SRTP member methods for `FSharpMath` functions have been renamed due to con
 - Added `Aardvark.Base.Fonts` from the `Aardvark.Rendering` repository.
 - Optimized partial active patterns by using struct representation
 - Added F# tensor utilities and math functions using SRTP
-- Fixed return type of `LengthSquared` for integer-based vectors. Now return integer instead of floating-point values.
+- Fixed return type of `LengthSquared` for integer-based vectors. Now returns integer instead of floating-point values.
 - Added missing readonly modifiers for structs
 - Renamed`CIeLuvf` to `CieLuvf`
 - Deprecated `GenericValues.zero`
