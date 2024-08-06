@@ -42,7 +42,7 @@ Some SRTP member methods for `FSharpMath` functions have been renamed due to con
 - Added missing readonly modifiers for structs
 - Renamed`CIeLuvf` to `CieLuvf`
 - Deprecated `GenericValues.zero`
-- Added `IPixLoader.CanEncode` and `IPixLoader.CanDecode`. This members indicate if a loader should be considered for saving and loading images respectively.
+- Added `IPixLoader.CanEncode` and `IPixLoader.CanDecode`. These members indicate if a loader should be considered for saving and loading images respectively.
 
 ## Removed obsolete APIs
 Some obsolete APIs have been removed:
