@@ -5,6 +5,8 @@
 * `Report.Verbosity` lets you control the verbosity of `ConsoleLogTarget` (in general each log target has its own verbosity)
 * You can add/remove targets as you like
 * A target needs to implement `ILogTarget` to for example redirect the Aardvark logging to another output
+* You can customize the Prefix of the logging string of the log targets derived from `TextLogTarget` (`ConsoleLogTarget` and `LogTarget`), e.g. you can add a timestamp to the file `LogTarget`:
+`Report.LogTarget.PrefixFun = threadIndex => String.Format("{0} {1:D2}: ", time.Elapsed.ToString(@"hh\:mm\:ss\:fff"), threadIndex);`
 
 ### Usage C#
 * `Report.Line` `Report.Warn` `Report.Error` are the most common functions found in: [Report.cs](https://github.com/aardvark-platform/aardvark.base/blob/master/src/Aardvark.Base/Reporting/Report.cs)
